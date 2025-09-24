@@ -22,7 +22,7 @@ public class MovementPlayer : MonoBehaviour
     void FixedUpdate()
     {
         Vector2 animaciones = movement.Player.Move.ReadValue<Vector2>() ;
-        animator.SetFloat(posX, animaciones.x,0.1f,Time.fixedDeltaTime);
+        animator.SetFloat("pos X", animaciones.x,0.1f,Time.fixedDeltaTime);
         animator.SetFloat(posY, animaciones.y, 0.1f, Time.fixedDeltaTime);
     }
 
